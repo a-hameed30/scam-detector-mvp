@@ -1,0 +1,7 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+transformers==4.35.2
+torch==2.5.1
+pydantic==2.5.0
+python-multipart==0.0.6
+slowapi==0.1.9
